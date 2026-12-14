@@ -29,7 +29,7 @@ function Brand() {
     <a className="brand" href="#home" aria-label="Nutan Enterprizes home">
       <img
         className="brand-logo"
-        src="/nutan-enterprizes-logo.jpeg"
+        src={`${import.meta.env.BASE_URL}nutan-enterprizes-logo.jpeg`}
         alt="Nutan Enterprizes — redefining spaces"
       />
     </a>
